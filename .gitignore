@@ -1,0 +1,9 @@
+# Archivos a ignorar
+evidence/*
+*.mp4
+*.mov
+*.zip
+*.har
+.DS_Store
+Thumbs.db
+.env
